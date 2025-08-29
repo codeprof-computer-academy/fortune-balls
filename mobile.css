@@ -1,0 +1,345 @@
+@media(max-width:450px){
+
+body {
+        width: 100%;
+        height: 100vh;
+        background-image: url("bg.jpg");
+        background-size: cover;
+        background-position: center center;
+
+    }
+
+    header{
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        padding: 10px 20px;
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header > nav{
+        position: absolute;
+        top:70px;
+        left:-300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 30px 20px;
+        background-color: rgb(26, 234, 234);
+        gap:30px;
+        width: 300px;
+        height: calc(100vh - 70px);
+        z-index: 10;
+    }
+
+    header > .brand{
+        display: flex;
+        align-items: center;
+        gap:10px;
+    }
+
+    header > .menu-btn{
+        width: 25px;
+        height: 25px;
+        background-image: url("menu.png");
+        background-size: cover;
+        background-position: center center;
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+  nav > .nav-brand{
+        width: 100%;
+        background-color: rgba(255,255,255,0.4);
+        display: flex;
+        align-items: center;
+        gap:10px;
+        border-radius: 5px;
+        padding: 10px 20px;
+       
+    }
+
+    nav > .navbar{
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      padding: 10px 20px;
+      gap:30px;
+    }
+
+    nav .navbar a{
+        display: flex;
+        align-items: center;
+        gap:10px;
+        font-size: 22px;
+        color:black;
+    }
+
+
+    nav > div{
+        width: 100%;
+        padding: 15px;
+        background-color: rgb(8, 209, 209);
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap:10px;
+        border-radius: 5px;
+
+    }
+
+    nav > div > span{
+        width: 34px;
+        height: 17px;
+        border-radius: 17px;
+        background-color: white;
+        position: relative;
+        cursor: pointer;
+    }
+
+    nav > div > span > small{
+        width: 17px;
+        height: 17px;
+        background-color: black;
+        border-radius: 50%;
+        position: absolute;
+        top:0;
+        left:0;
+    }
+
+main{
+    width: 100%;
+    height: calc(100vh - 110px);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+main > .title{
+    font-size: 30px;
+    font-weight: bold;
+    width: 80%;
+    background-color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+main > .ball-container{
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+main > .ball-container  > img{
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    animation-name: rotate-ball;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+
+main > .start-btn{
+    width: fit-content;
+    padding: 15px 20px;
+    background-color: darkorange;
+    color:white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.game-arena{
+    position: absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background-color: whitesmoke;
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.close-arena-btn{
+    position: absolute;
+    top:30px;
+    right: 30px;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    padding: 4px;
+
+}
+
+.close-arena-btn:hover{
+    background-color: red;
+}
+.game-arena > h2{
+    font-size: 30px;
+    color:blueviolet;
+    background-color: wheat;
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.game-arena > .gen-btn{
+    width: 80%;
+    padding: 15px 20px;
+    border: 1px solid darkorange;
+    color:darkorange;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+.game-arena > div{
+    width: 100%;
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+}
+.game-arena > div > div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+
+}
+
+.game-arena > div > div > span{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color:black;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+.player-balls > span{
+    background: linear-gradient(45deg, red, rgb(150, 43, 4), orangered, rgb(147, 3, 3));
+    
+}
+
+.computer-balls > span{
+    background: linear-gradient(45deg, green, rgb(3, 66, 3), rgb(9, 231, 9));
+} 
+
+span.match{
+    background: linear-gradient(45deg, green, rgb(3, 66, 3), rgb(9, 231, 9));
+}
+div.player-container{
+    display: none;
+}
+
+div.computer-container{
+    display: none;
+}
+.stake-btn{
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: black;
+    color:white;
+    border-radius: 10px;
+    font-size: 20px;
+    display: none;
+}
+footer{
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    font-size: 10px;
+}
+
+/* utility class */
+.show-nav{
+    left:0;
+}
+
+button.change-bg{
+    background-image: url("close.png");
+    transform: rotate(360deg);
+    
+}
+
+small.slide-theme-ball{
+    left:17px;
+}
+
+.header-dark-theme{
+    background-color: black;
+    color:white;
+
+}
+
+.menu-btn-dark-theme{
+    filter: invert(10);
+}
+
+.nav-dark-theme{
+    background-color: rgb(42, 42, 42);
+}
+
+.white-icon{
+    filter: invert(10);
+}
+
+.navbar a.white-text{
+    color:white;
+}
+
+
+/* animation engine */
+@keyframes rotate-ball {
+
+    from{
+      transform: rotate(0deg);
+    }
+
+    to{
+      transform: rotate(360deg);
+    }
+}
+
+}
